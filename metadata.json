@@ -1,0 +1,5 @@
+{
+  "name": "LäxHjälpen",
+  "description": "En app för att träna på begreppsläxor genom att ta en bild av läxan.",
+  "requestFramePermissions": ["camera"]
+}
